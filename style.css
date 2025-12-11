@@ -1185,7 +1185,7 @@ From Uiverse.io by andrew-demchenk0
 
 .section-ten{
     width: 100%;
-    min-height:90vh;
+    min-height:100vh;
     background-color:#354f52;
     position: relative;
     
@@ -1197,7 +1197,7 @@ From Uiverse.io by andrew-demchenk0
 }
 .section-ten-first-div{
     width: 100%;
-    min-height:90vh;
+    min-height:100vh;
     display: flex;
     justify-content: center;
     align-items: center;

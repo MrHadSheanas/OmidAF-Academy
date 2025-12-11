@@ -190,6 +190,9 @@ font-size:0.7rem;
     header ul{
         padding: 3px;
     }
+    #Right-Five-Mune{
+        display: none;
+    }
     header ul ol{
         padding: 2px;
     }
