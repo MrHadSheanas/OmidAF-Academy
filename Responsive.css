@@ -1,0 +1,204 @@
+@media (max-width:1300px){
+    .Right-Mune-page,.Left-Mune-Page{
+        width: 30%;
+        height: 65vh;
+    }
+}
+@media (max-width: 1064px) {
+    #remove1 {
+        display: none;
+    }
+    .Right-Mune-page,.Left-Mune-Page{
+        width: 34%;
+        height: 60vh;
+    }
+    
+}
+@media (max-width:895px) {
+    #remove2{
+        display: none;
+    }
+    .section-first{
+        height:90vh;
+    }
+    .inputs-and-buttom{
+        width: 40%;
+    }
+}
+@media (max-width:800px) {
+    .remove3{
+        display: none;
+    }
+    .Right-Mune-page,.Left-Mune-Page{
+        width: 45%;
+    }
+    .section-thired{
+    width: 100%;
+    min-height:100vh;
+    background-color: #e8eeec;
+    color:black;
+    transition: all .2s;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    flex-wrap: wrap;
+    padding-top: 100px;
+    
+}
+.section-thired-firstDiv{
+    display: flex;
+    width: 100%;
+    flex-wrap: wrap;
+    position: relative;
+}
+.section-fuore{
+    width: 100%;
+    min-height:100vh;
+    position: relative;
+    padding:5px;
+    padding-top:10px;
+    padding-right:10px;
+    text-align: center;
+    padding-right: 0;
+}
+.section-fuore div{
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+}
+.section-fuore div span video{
+    display: inline;
+    width:100%;
+}
+.section-fuore .section-fuore-firstDiv span{
+    width:100%;
+    display: flex;
+    flex-wrap: wrap;
+    direction: rtl;
+    padding-top: 20px;
+    padding-right:0;
+    text-align:start;
+}
+    
+}
+@media (max-width:630px){
+    .remove4{
+        display: none;
+    }
+    .Right-Mune-page,.Left-Mune-Page{
+        width: 60%;
+    }
+    .section-first .text-first-page h1{
+    font-weight: 500;
+    padding-bottom: 10px;
+    font-size: 1.6rem;
+}
+.section-first .text-first-page h5{
+    font-weight: 500;
+    padding-bottom:20px;
+    font-size: 1rem;
+
+}
+.inputs-and-buttom{
+background-color: white;
+color: black;
+width:55%;
+position: relative;
+direction: rtl;
+text-align:start;
+padding-bottom:10px;
+float: right;
+display: block;
+font-size:0.7rem;
+}
+.search-controls input{
+    padding: 6px;
+    outline-style: none;
+    outline: none;
+    width: 80%;
+    direction: rtl;
+    border: none;
+    font-size: 1rem;
+    font-weight: 500;
+    border-top-left-radius:8px;
+    border-bottom-left-radius: 8px;
+    border-top: .2px solid rgba(0, 0, 0, 0.352);
+}
+
+.inputs-and-buttom{
+    padding: 2px;
+    padding-right:5px;
+      border-top-left-radius:3px;
+}
+.inputs-and-buttom .labelinputs-and-buttom-inThis{
+    padding: 5px;
+    padding-right: 15px;
+    border:0.2px rgba(0, 0, 0, 0.26) solid;
+    border-radius:8px;
+  
+}
+.btn-with-600{
+    display: none;
+}
+.section-five .section-five-BigesstDiv{
+    display: flex;
+    flex-wrap: wrap;
+    flex-flow: row;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    direction: rtl;
+    padding:5px;
+    padding-right:0;
+    transition: all 0.4s;
+}
+.section-five .section-five-BigesstDiv1{
+    margin-left:10px;
+    background-color: white;
+    padding: 10px;
+    width:400px;
+    position: relative;
+    border-radius:4px;
+    padding-bottom:10px;
+
+}
+.section-five-BigesstDiv11{
+    border-top: .2px solid #a4c3b2;
+    padding:5px;
+    padding-top:15px;
+    margin-top:15px;
+
+}
+.section-five-BigesstDiv-title{
+    text-align: center;
+    margin: auto;
+    width: 100%;
+    margin-top:15px;
+    padding: 0;
+    margin: 0;
+    padding-top:10px;
+    font-size:4rem;
+}
+}
+@media (max-width:430px){
+    .img-ul1{
+        padding: 0;margin: 0;
+    }
+    header ul{
+        padding: 3px;
+    }
+    header ul ol{
+        padding: 2px;
+    }
+    .Right-Mune-page,.Left-Mune-Page{
+        width: 95%;
+    }
+    .inputs-and-buttom{
+background-color: white;
+width:65%;
+
+}
+}

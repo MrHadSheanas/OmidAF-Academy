@@ -1,0 +1,1983 @@
+@import url('https://fonts.googleapis.com/css2?family=Markazi+Text:wght@400..700&display=swap');
+Font{
+    first-part{
+  font-family: "Markazi Text", serif;
+  font-optical-sizing: auto;
+  font-weight:500;
+  font-style: normal;
+    }
+    second-part{
+        font-family: "Scheherazade New", serif;
+        font-weight: 700;
+        font-style: normal;
+    }
+    tird-part{
+        font-family: "Oi", serif;
+  font-weight: 400;
+  font-style: normal;
+    }
+}
+color{
+    color: #1A2421;
+    color: #043927;
+    color: #1B4D3E;
+    color: #507D2A;
+    color: #4C9141;
+    color: #177245;
+    color: #177245;
+    color: #004B49;
+    color: #0D98BA;
+    color: #20B2AA;
+    color: #00CC99;
+}
+
+*{
+    padding: 0;margin: 0;
+    box-sizing: border-box;
+    font-family: "Markazi Text", serif;
+  font-optical-sizing: auto;
+  font-weight:500;
+  font-style: normal;
+    
+}
+header{
+    position:fixed;
+    display: flex;
+    width: 100%;
+    height: 10vh;
+    padding: 10px 5px;
+    padding-top: 30px;
+    background-color:#F0FFF0;
+    align-items: center;
+    justify-content: space-between; /* ensure space between left and right groups */
+    font-family: "Markazi Text", serif;
+  font-optical-sizing: auto;
+  font-weight:500;
+  font-style: normal;
+  z-index: 1000; 
+
+}
+header a{
+    text-decoration: none;
+    color: inherit;
+}
+header img{
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+}
+header ul{
+    display: flex;
+    list-style: none;
+    gap:0.5rem;
+    z-index:1000;
+    background-color: white;
+}
+
+header .second-ul ol{
+    /* keep list style removed for nested lists as well */
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    
+}
+.have-color-D{
+    color:#e29b0b;
+    border: 1px solid #e29b0b;
+}
+header ul .have-border{
+    background-color:#e5fde8;
+    border: #b8dbd955 solid 2x;
+    text-align: center;
+    padding:5px;
+    margin: auto;
+    border-radius: 5px;
+    color:#177e89;
+
+}
+.img-ul1{
+    padding: 0;
+}
+header ul .have-color,.have-color-D{
+    color: black;
+}
+header ul .have-border:hover,#mune:hover{
+    background-color: #177e89;
+    color: white;
+
+}
+
+
+header ul .have-color-D:hover{
+    background-color:#e29b0b;
+    color: white;
+}
+header ul .have-color-D1:hover{
+    background-color:#aaf0d1;
+
+}
+
+header .mune-FreeResourse{
+    display:block;
+    position: absolute;
+    z-index: 1;
+    top:-60vh;
+    width: 99.2%;
+    height: 60vh;
+    background-color:#e5fde8;
+    display:flex;
+    align-items:center;
+    list-style: none;
+    overflow: hidden;
+    transition: all .6s;
+    z-index:-1;
+}
+
+header .mune-FreeResourse .first{
+    width: 20%;
+    direction: rtl;
+    font-weight: 700;
+}
+header .mune-FreeResourse .first img{
+    width: 100%;
+    height: 20vh;
+    border-radius:5px;
+    padding: 0;
+}
+.Notshow{
+    display: none;
+}
+header .mune-FreeResourse .li-tired{
+    font-size: 1.7rem;
+    font-weight: 600;
+   
+    
+}
+header .mune-FreeResourse .li-tired ol:hover ,.li-second ol:hover{
+        background-image:linear-gradient(#20b2ab43, #00cc223f);
+
+
+}
+
+
+
+.ol-in-ol{
+    width: 100%;
+    padding: 0;
+}
+.clock-atMune{
+    text-align: center;
+    position: relative;
+    display: flex;
+    gap: 1rem;
+    min-height: 20vh;
+    background-color: #004B49;
+    border-radius: 10px;
+    width: 160px;
+    margin-top: 10px;
+    margin-left: 5px;
+    padding: 0;
+}
+.li-inThisBorder{
+    padding: 0;
+    margin: 0;
+    display: flex-inline;
+    justify-content: left;
+    width: 200px;
+    padding: 10px;
+
+}
+
+/* Animated border that draws from top -> right -> bottom -> left -> back to top on hover
+   Usage: add class "animated-border" to the div that contains your text. */
+.clock-atMune{
+    position: relative;
+    display: inline-block; /* or block as needed */
+    padding: 1rem 1.25rem;
+    background: #fff;
+    border-radius: 8px;
+    /* Four layered backgrounds used as the four border segments (top, right, bottom, left) */
+    background-image:
+        linear-gradient(#177245, #53937f),
+        linear-gradient(rgb(103, 229, 149), #286d5b),
+        linear-gradient(#0D98BA, #20B2AA),
+        linear-gradient(#20B2AA, #00CC99);
+    background-repeat: no-repeat;
+    /* set initial sizes so nothing is visible until hover */
+    background-size: 0% 3px, 3px 0%, 0% 3px, 3px 0%;
+    background-position: top left, top right, bottom right, bottom left;
+}
+.clock-atMune:hover{
+animation: drawBorder 1s linear forwards;
+}
+
+/* keyframes animate the four background-size layers step by step */
+@keyframes drawBorder {
+    0%{
+        background-size: 0% 3px, 3px 0%, 0% 3px, 3px 0%;
+    }
+    25%{
+        background-size: 100% 3px, 3px 0%, 0% 3px, 3px 0%; /* top drawn */
+    }
+    50%{
+        background-size: 100% 3px, 3px 100%, 0% 3px, 3px 0%; /* right drawn */
+    }
+    75%{
+        background-size: 100% 3px, 3px 100%, 100% 3px, 3px 0%; /* bottom drawn */
+    }
+    100%{
+        background-size: 100% 3px, 3px 100%, 100% 3px, 3px 100%; /* left drawn */
+    }
+}
+
+
+
+/* Optional: make the inner content background match page background so the border looks like a thin line */
+.clock-atMune:where(*){
+    z-index: 0;
+}
+.li-tired:where(*){
+    z-index: 2;
+}
+
+.After-mune-FreeResourse{
+    width: 100%;
+    height: 80vh;
+    position: fixed;
+    top:19vh;
+    left: 0;
+    /* background-color: rgba(0, 0, 0, 0.865); */
+    z-index: -2;
+    
+}
+#Freeresourse{
+    position: relative;
+}
+#arrow-down{
+    position: absolute;
+    top: 20px;
+    display: none;
+}
+
+.showing{
+    display:flex;
+
+}
+@keyframes move{
+    0%{
+        transform: translateY(-100px);
+    }
+    100%{
+        transform: translateX(0);
+    }
+}
+
+.Right-Mune-page{
+width: 20%;
+min-height:80vh;
+background-color: white;
+position: absolute;
+top:12vh;
+right: 0;
+display:none;
+direction: rtl;
+padding-right: 20px;
+padding-top: 10px;
+border-top-left-radius: 10px;
+border-bottom-left-radius: 10px;
+}
+.Right-Mune-page ol ol{
+    display: inline-block;}
+.icon-mune-right{
+    background-color: #177e891f;
+    border-radius: 5px;
+    padding-right: 5px;
+
+}
+.icon-mune-right:hover{
+    background-color: #0D98BA;
+    border-radius: 4px;
+    
+}
+.Close-mune-door{
+    display: block;
+}
+.Close-mune-door:hover{
+    color: red;
+}
+.li-stop::marker{
+    content: '';
+}
+
+.section-first{
+    width: 100%;
+    min-height: 90vh;
+    padding: 0;margin: 0;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items:center;
+    z-index:1;
+    text-align:center;
+    
+}
+
+.section-first .imag-first-page{
+    width: 100%;
+    height: 120vh;
+    position: absolute;
+    top:0;
+    left: 0;
+    z-index: -2;
+
+}
+.color-of-image-1{
+    background-color: #000000bd;
+    width: 100%;
+    height: 120vh;
+    position: absolute;
+     top:0;
+    left: 0;
+    z-index: -1;
+}
+.Left-Mune-Page{
+   width: 20%;
+height:80vh;
+background-color: white;
+position: absolute;
+top:11vh;
+left:0;
+direction: rtl;
+padding-right: 20px;
+padding-top: 10px;
+border-top-right-radius: 10px;
+border-bottom-right-radius: 10px; 
+overflow-y:scroll;
+display: none;
+}
+.Left-Mune-Page ol ol{
+    display: inline;
+    transition: all .2s;
+}
+.icon-mune-left:hover{
+    transform: translateY(-4px);
+    background-color:rgba(163, 111, 111, 0.473);
+}
+
+.section-first .text-first-page{
+    color: white;
+    z-index: 2;
+}
+.section-first .text-first-page h1{
+    font-weight: 700;
+    padding-bottom: 20px;
+}
+.section-first .text-first-page h5{
+    font-weight: 700;
+    padding-bottom:35px;
+}
+.inputs-and-buttom{
+background-color: white;
+color: black;
+width:35%;
+position: relative;
+direction: rtl;
+text-align:start;
+padding-bottom: 20px;
+float: right;
+display: block;
+}
+
+.inputs-and-buttom{
+    padding: 5px;
+    padding-right: 15px;
+      border-top-left-radius: 5px;
+}
+.inputs-and-buttom .labelinputs-and-buttom-inThis{
+    padding: 5px;
+    padding-right: 15px;
+    border:0.2px rgba(0, 0, 0, 0.26) solid;
+    border-radius:8px;
+  
+}
+.search-controls{
+    display:block;
+    text-align:end;
+    padding-top:15px;
+    padding-bottom:20px;
+    outline:none;
+
+}
+.search-controls input{
+    padding: 6px;
+    outline-style: none;
+    outline: none;
+    width: 100%;
+    direction: rtl;
+    border: none;
+    font-size: 1.3rem;
+    font-weight: 500;
+    border-top-left-radius: 8px;
+    border-bottom-left-radius: 8px;
+    border-top: .2px solid rgba(0, 0, 0, 0.352);
+}
+.search-controls .search-buttons{
+    padding-top: 30px;
+    display: flex;
+    justify-content: space-between;
+    direction: rtl;
+}
+.search-controls .search-buttons button{
+    padding: 6px;
+    border-radius: 8px;
+    border: none;
+}
+.search-controls .search-buttons button:hover{
+    background-color: #043927;
+    color: white;
+
+}
+.Images-First-Part-For-show{
+    width: 95%;
+    height: 20vh;
+    z-index:2;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all .4s ease;
+}
+.Images-First-Part-For-show div{
+    overflow: hidden;
+    border-radius: 8px;
+    transition: all .4s ease;
+
+}
+.Images-First-Part-For-show img{
+    width: 290px;
+    height: 210px;
+    transition: all .4s;
+}
+.resource-view-img{
+    margin-left: 10px;
+    border-radius: 10px;
+    border: #fffefe61 solid 1px;
+    box-shadow: 5px 5px   10px rgba(255, 255, 255, 0.346);
+     overflow: hidden;
+     transition:all .7s;
+
+}
+.resource-view-img:hover{
+   transform: scaleY(1.1) scaleX(1.05);
+}
+.section-thired{
+    width: 100%;
+    min-height:100vh;
+    background-color: #e8eeec;
+    color:black;
+    transition: all .2s;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    padding-top: 100px;
+    
+}
+
+.section-thired-firstDiv{
+    display: flex;
+    width: 100%;
+    position: relative;
+}
+.section-thired-firstDiv-text{
+    direction: rtl;
+    display: flex;
+    flex-wrap: wrap;
+    padding-right: 20px;
+    justify-content: center;
+    align-items: center;
+}
+
+.section-thired-firstDiv-text div{
+    display: flex;
+    display: inline;
+    position: relative;
+    width:47%;
+    padding-right: 10px;
+    border: rgb(179, 245, 206) 1px solid;
+    border-radius: 20px;
+    
+}
+.section-thired-firstDiv-text div svg:hover{
+    transform: scale(1.3);
+    color: white;
+}
+.section-thired-firstDiv-images{
+direction: rtl;
+}
+.section-fuore{
+    width: 100%;
+    min-height:100vh;
+    position: relative;
+    padding: 5px;
+    padding-top: 20px;
+    padding-right: 20px;
+    text-align: center;
+}
+.section-fuore div{
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+}
+.section-fuore div span video{
+    display: inline;
+    width:100%;
+}
+.section-fuore .section-fuore-firstDiv span{
+    width: 50%;
+    display: flex;
+    flex-wrap: wrap;
+    direction: rtl;
+    padding-top: 20px;
+    padding-right:40px;
+    text-align:start;
+}
+.section-fuore .section-fuore-firstDiv span h1{
+    text-align: center;
+    width: 100%;
+}
+
+.section-five{
+    display:block;
+    width: 100%;
+    min-height:55vh;
+    position: relative;
+    background-color:  #e8eeec;
+    z-index: 1;
+}
+.section-five .section-five-BigesstDiv{
+    display: flex;
+    flex-wrap: wrap;
+    flex-flow: row;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    direction: rtl;
+    padding:10px;
+    padding-right:0;
+    transition: all 0.4s;
+    padding-bottom:40px;
+}
+.section-five .section-five-BigesstDiv1{
+    margin-left:35px;
+    background-color: white;
+    padding: 10px;
+    width: 500px;
+    position: relative;
+    border-radius:8px;
+    padding-bottom:15px;
+
+}
+
+.section-five-BigesstDiv1 {
+  transition: transform 0.4s ease;
+  animation: trnslate alternate infinite ease-in-out;
+  transition: all 2s;
+
+}
+.section-five .section-five-BigesstDiv1 div{
+    width: 400px;
+    transition: all .5s;
+}
+.section-five .section-five-BigesstDiv div img{
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    display: inline;
+}
+.section-five .section-five-BigesstDiv div h5{
+    display: inline;
+}
+
+.svg-five-section{
+width:130px;
+height:110px;
+direction:unset;
+}
+.section-five-BigesstDiv11 p{
+display: inline;
+}
+.section-five-BigesstDiv11{
+    border-top: .2px solid #a4c3b2;
+    padding: 10px;
+    padding-top: 40px;
+    margin-top: 20px;
+
+}
+.section-five-BigesstDiv{
+    padding-top: 0;
+    margin: 0;}
+.section-five-BigesstDiv-title{
+    text-align: center;
+    margin: auto;
+    width: 100%;
+    margin-top: 30px;
+    padding: 0;
+    margin: 0;
+    padding-top: 20px;
+    font-size: 5rem;
+}
+.section-five-BigesstDiv-title h1{
+    font-size: 3rem;
+    font-weight: 900;
+    padding-top: 10px;
+     font-family: "IBM Plex Sans Arabic", sans-serif;
+  font-weight: 300;
+  font-style: normal;
+
+}
+
+
+/* From Uiverse.io by xopc333 */ 
+.button-section-five,.button-section-five1{
+  display: block;
+  position:absolute;
+  top:30vh;
+  left: 40px;
+  width: 56px;
+  height: 56px;
+  margin: 0;
+  overflow: hidden;
+  outline: none;
+  background-color:#1a535c;
+  cursor: pointer;
+  border: 0;
+  border-radius: 50%;
+  z-index: 1000;
+}
+.button-section-five1{
+    position: absolute;
+    left:95%;
+    transform: rotate(180deg);
+}
+
+.button-section-five:before,
+.button-section-five:after {
+  content: "";
+  position: absolute;
+  border-radius: 50%;
+  inset: 7px;
+}
+
+.button-section-five:before {
+  border: 4px solid #f0eeef;
+  transition: opacity 0.4s cubic-bezier(0.77, 0, 0.175, 1) 80ms,
+    transform 0.5s cubic-bezier(0.455, 0.03, 0.515, 0.955) 80ms;
+}
+
+.button-section-five:after {
+  border: 4px solid #96daf0;
+  transform: scale(1.3);
+  transition: opacity 0.4s cubic-bezier(0.165, 0.84, 0.44, 1),
+    transform 0.5s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+  opacity: 0;
+}
+
+.button-section-five:hover:before,
+.button-section-five:focus:before {
+  opacity: 0;
+  transform: scale(0.7);
+  transition: opacity 0.4s cubic-bezier(0.165, 0.84, 0.44, 1),
+    transform 0.5s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+.button-section-five:hover:after,
+.button-section-five:focus:after {
+  opacity: 1;
+  transform: scale(1);
+  transition: opacity 0.4s cubic-bezier(0.77, 0, 0.175, 1) 80ms,
+    transform 0.5s cubic-bezier(0.455, 0.03, 0.515, 0.955) 80ms;
+}
+
+.button-box {
+  display: flex;
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+
+.button-elem {
+  display: block;
+  width: 20px;
+  height: 20px;
+  margin: 17px 18px 0 18px;
+  transform: rotate(180deg);
+  fill: #f0eeef;
+}
+.button-elem1{
+    transform: rotate(180deg);
+}
+
+
+.button-section-five:hover .button-box,
+.button-section-five:focus .button-box {
+  transition: 0.4s;
+  transform: translateX(-56px);
+}
+
+
+
+
+/* From Uiverse.io by Cornerstone-04 */ 
+.box-six-section{
+  width: 140px;
+  height: auto;
+  float: left;
+  transition: .5s linear;
+  position: relative;
+  display: block;
+  overflow: hidden;
+  padding: 15px;
+  text-align: center;
+  margin: 0 5px;
+  background: transparent;
+  text-transform: uppercase;
+  font-weight: 900;
+}
+
+.box-six-section:before {
+  position: absolute;
+  content: '';
+  left: 0;
+  bottom: 0;
+  height: 4px;
+  width: 100%;
+  border-bottom: 4px solid transparent;
+  border-left: 4px solid transparent;
+  box-sizing: border-box;
+  transform: translateX(100%);
+}
+
+.box-six-section:after {
+  position: absolute;
+  content: '';
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 4px;
+  border-top: 4px solid transparent;
+  border-right: 4px solid transparent;
+  box-sizing: border-box;
+  transform: translateX(-100%);
+}
+
+.box-six-section:hover{
+  box-shadow: 0 5px 15px rgba(144, 126, 82, 0.305);
+    background-color:#ff8811;
+    color:white;
+    border-radius: 8px;
+}
+.box-six-section:hover:before{
+  border-color: #ff8811;
+  height: 100%;
+  transform: translateX(0);
+  transition: .3s transform linear, .3s height linear .3s;
+  border-radius: 8px;
+}
+
+.box-six-section:hover:after{
+  border-color: #ff8600;
+  height: 100%;
+  transform: translateX(0);
+  transition: .3s transform linear, .3s height linear .5s;
+  border-radius: 8px;
+}
+
+.button-six-section{
+  color:black;
+  text-decoration: none;
+  cursor: pointer;
+  outline: none;
+  border: none;
+  background-color:transparent;
+  padding: 0;
+  transition: backgroundcolor .2s ease;
+  border-radius:8px;
+}
+.section-six{
+    width: 100%;
+    min-height:100vh;
+    display: flex;
+    position: relative;
+    padding-bottom: 20px;
+}
+.section-six .section-six-first{
+    width: 100%;
+    position: relative;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    z-index: 1;
+    padding-top: 30px;
+}
+.section-six .section-six-first h1{
+    width: 100%;
+    text-align: center;
+    padding-bottom: 30px;
+    
+}
+.section-six .section-six-first div{
+    width: 300px;
+    min-height:35vh;
+    padding: 6px;
+    margin: 20px;
+    direction: rtl;
+    text-align: center;
+    background-color:#e1ecf7;
+    border-radius: 10px;
+}
+.section-six .section-six-first div a{
+    width: 100%;
+}
+.section-six .section-six-first div a button{
+    width: 100%;
+     display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.section-six .section-six-first div a button span{
+    width: 80%;
+    text-align: center;
+    margin: auto;
+   
+}
+/* From Uiverse.io by adamgiebl */ 
+.cssbuttons-io-button {
+  background: #a370f0;
+  color: white;
+  font-family: inherit;
+  padding: 0.35em;
+  padding-left: 1.2em;
+  font-size: 17px;
+  font-weight: 500;
+  border-radius: 0.9em;
+  border: none;
+  letter-spacing: 0.05em;
+  display: flex;
+  align-items: center;
+  box-shadow: inset 0 0 1.6em -0.6em #714da6;
+  overflow: hidden;
+  position: relative;
+  height: 2.8em;
+  padding-right: 3.3em;
+  cursor: pointer;
+}
+
+.cssbuttons-io-button .icon {
+  background: white;
+  margin-left: 1em;
+  position: absolute;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 2.2em;
+  width: 2.2em;
+  border-radius: 0.7em;
+  box-shadow: 0.1em 0.1em 0.6em 0.2em #7b52b9;
+  right: 0.3em;
+  transition: all 0.3s;
+}
+
+.cssbuttons-io-button:hover .icon {
+  width: calc(100% - 0.6em);
+}
+
+.cssbuttons-io-button .icon svg {
+  width: 1.1em;
+  transition: transform 0.3s;
+  color: #7b52b9;
+}
+
+.cssbuttons-io-button:hover .icon svg {
+  transform: translateX(0.1em);
+}
+
+.cssbuttons-io-button:active .icon {
+  transform: scale(0.95);
+}
+.section-seven{
+    width: 73%;
+    height: 40vh;
+    position: relative;
+     margin: auto;
+    text-align: center;
+    
+}
+.section-seven .section-seven-first-div{
+    width: 100%;
+    background-color:#007f5f;
+    text-align: center;
+    position: relative;
+    height: 10vh;
+    margin-top: 10px;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    border-radius: 8px;
+    color: white;
+}
+.section-seven #section-seven-second-div{
+    background-color: #1e96fc;
+     width: 100%;
+    text-align: center;
+    position: relative;
+    height: 30vh;
+    margin-top: 10px;
+    justify-content: center;
+    align-items: center;
+    display:flex;
+    border-radius: 8px;
+    color: white;
+    position: relative;
+    width: 100%;
+    flex-direction: column;
+    direction: rtl;
+
+}
+
+.section-eight{
+    width: 100%;
+    min-height:45vh;
+    position: relative;
+    z-index: 1;
+    display: block;
+    padding-top: 30px;
+}
+.section-eight .section-eight-first-div{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    position: relative;
+    padding-bottom: 20px;
+}
+.section-eight .section-eight-first-div div{
+    max-width: 300px;
+    min-height:35vh;
+    position: relative;
+    direction: rtl;
+    margin-right:15px;
+}
+
+.section-eight .section-eight-first-div div img{
+    width:100%;
+    position: relative;
+    padding-bottom: 20px;
+    height:30vh;
+}
+
+/* From Uiverse.io by MuhammadHasann */ 
+.button-section-nine{
+  --dark: #181818;
+  --light: #090909;
+  --active: 0;
+
+  cursor: pointer;
+  position: relative;
+
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+
+  transform-origin: center;
+
+  background-color: transparent;
+
+  border: none;
+}
+
+.button-section-nine:hover {
+  --active: 1;
+}
+.icon_cont {
+  overflow: clip;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  width: calc(var(--active) * 1.5rem + (1 - var(--active)) * 0.5rem);
+  height: calc(var(--active) * 1.5rem + (1 - var(--active)) * 0.5rem);
+  background-color: hsla(0, 0%, 85%, var(--active));
+
+  border: 1px solid var(--light);
+  border-radius: 9999px;
+  transition: all 0.5s ease-in-out;
+}
+
+.icon-than{
+  font-size: 0.75rem;
+  color: var(--dark);
+  line-height: 1rem;
+
+  transform: translateX(calc(-1rem * (1 - var(--active))));
+  transition: transform 0.5s ease-in-out;
+}
+
+.text_button {
+  position: relative;
+
+  display: inline-block;
+
+  padding-block: 0.5rem;
+
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--light);
+
+  text-transform: capitalize;
+}
+.text_button::before {
+  content: "";
+
+  position: absolute;
+  bottom: 0;
+  right: 0;
+
+  width: calc((1 - var(--active)) * 100%);
+  height: 1px;
+  background-color: var(--light);
+
+  border-radius: 9999px;
+  transition: width 0.5s ease-in-out;
+}
+
+.section-nine{
+    display: block;
+    position: relative;
+    width: 100%;
+    min-height: 100vh;
+    padding: 5px;
+    padding-top: 30px;
+    z-index: 1;
+    background-color:#e8eeec;
+}
+.section-nine div{
+    display: flex;
+    direction: rtl;
+    flex-wrap: wrap;
+    position: relative;
+}
+.section-nine div h1{
+    width: 100%;
+    display: block;
+    padding-bottom: 20px;
+}
+.section-nine div li{
+    padding:4px;
+    padding-right:8px;
+    position: relative;
+    width:240px;
+}
+.section-nine div .specific-li-section-nine{
+    width: 360px;
+}
+.section-nine div li::marker{
+    content: '';
+}
+.section-nine div li ol{
+    padding-right: 5px;
+    position: relative;
+}
+.section-nine div li a{
+    text-decoration: none;
+    color: black;
+}
+
+
+
+#navbody {
+  width: 300px;
+  height: 60px;
+  background-color: rgb(255, 255, 255);
+  border-radius: 40px;
+  box-shadow: 0px 10px 15px rgba(0, 0, 0, 0.041);
+  align-items: center;
+  justify-content: center;
+  display: flex;
+}
+
+.ul-nav{
+  list-style: none;
+  width: 100%;
+  background-color: transparent;
+  display: flex;
+  justify-content: space-between;
+  margin-top: 5px;
+}
+
+.ul-nav .li-nav {
+  display: inline-block;
+}
+
+.radio {
+  display: none;
+}
+
+.svg-nav{
+  width: 70px;
+  height: 70px;
+  opacity: 80%;
+  cursor: pointer;
+  padding: 13px 20px;
+  transition: 0.2s;
+}
+
+.ul-nav .li-nav .svg-nav:hover {
+  transition: 0.1s;
+  color: rgb(235, 40, 176);
+  position: relative;
+  margin-top: -4px;
+  opacity: 100%;
+}
+
+.radio:checked + label .li-nav .svg-nav {
+  color: rgb(235, 40, 176);
+  fill-rule: evenodd;
+}
+
+From Uiverse.io by andrew-demchenk0 
+.rating:not(:checked) > input {
+  position: absolute;
+  appearance: none;
+}
+
+.rating:not(:checked) > label {
+  float: right;
+  cursor: pointer;
+  font-size: 30px;
+  color: #666;
+}
+
+.rating:not(:checked) > label:before {
+  content: '★';
+}
+
+.rating > input:checked + label:hover,
+.rating > input:checked + label:hover ~ label,
+.rating > input:checked ~ label:hover,
+.rating > input:checked ~ label:hover ~ label,
+.rating > label:hover ~ input:checked ~ label {
+  color: #e58e09;
+}
+
+.rating:not(:checked) > label:hover,
+.rating:not(:checked) > label:hover ~ label {
+  color: #ff9e0b;
+}
+
+.rating > input:checked ~ label {
+  color: #ffa723;
+}
+
+
+.section-ten{
+    width: 100%;
+    min-height:90vh;
+    background-color:#354f52;
+    position: relative;
+    
+    
+}
+.section-ten-first-div-li-one{
+  direction: rtl;
+  color: white;
+}
+.section-ten-first-div{
+    width: 100%;
+    min-height:90vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    padding-top: 30px;
+}
+
+/* From Uiverse.io by Prince4fff */ 
+.card p {
+  font-size: 17px;
+  font-weight: 400;
+  line-height: 20px;
+  color: #666;
+}
+
+.card p.small {
+  font-size: 14px;
+}
+
+.go-corner {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: absolute;
+  width: 32px;
+  height: 32px;
+  overflow: hidden;
+  top: 0;
+  right: 0;
+  background-color: #00838d;
+  border-radius: 0 4px 0 32px;
+}
+
+.go-arrow {
+  margin-top: -4px;
+  margin-right: -4px;
+  color: white;
+  font-family: courier, sans;
+}
+
+.card1 {
+  display: block;
+  position: relative;
+  max-width: 262px;
+  background-color: #f2f8f9;
+  border-radius: 4px;
+  padding: 32px 24px;
+  margin: 12px;
+  text-decoration: none;
+  z-index: 0;
+  overflow: hidden;
+}
+
+.card1:before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  top: -16px;
+  right: -16px;
+  background: #00838d;
+  height: 32px;
+  width: 32px;
+  border-radius: 32px;
+  transform: scale(1);
+  transform-origin: 50% 50%;
+  transition: transform 0.25s ease-out;
+}
+
+.card1:hover:before {
+  transform: scale(21);
+}
+
+.card1:hover p {
+  transition: all 0.3s ease-out;
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.card1:hover h3 {
+  transition: all 0.3s ease-out;
+  color: #fff;
+}
+
+.card2 {
+  display: block;
+  top: 0px;
+  position: relative;
+  max-width: 262px;
+  background-color: #f2f8f9;
+  border-radius: 4px;
+  padding: 32px 24px;
+  margin: 12px;
+  text-decoration: none;
+  z-index: 0;
+  overflow: hidden;
+  border: 1px solid #f2f8f9;
+}
+
+.card2:hover {
+  transition: all 0.2s ease-out;
+  box-shadow: 0px 4px 8px rgba(38, 38, 38, 0.2);
+  top: -4px;
+  border: 1px solid #ccc;
+  background-color: white;
+}
+
+.card2:before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  top: -16px;
+  right: -16px;
+  background: #00838d;
+  height: 32px;
+  width: 32px;
+  border-radius: 32px;
+  transform: scale(2);
+  transform-origin: 50% 50%;
+  transition: transform 0.15s ease-out;
+}
+
+.card2:hover:before {
+  transform: scale(2.15);
+}
+
+.card3 {
+  display: block;
+  top: 0px;
+  position: relative;
+  max-width: 262px;
+  background-color: #f2f8f9;
+  border-radius: 4px;
+  padding: 32px 24px;
+  margin: 12px;
+  text-decoration: none;
+  overflow: hidden;
+  border: 1px solid #f2f8f9;
+}
+
+.card3 .go-corner {
+  opacity: 0.7;
+}
+
+.card3:hover {
+  border: 1px solid #00838d;
+  box-shadow: 0px 0px 999px 999px rgba(255, 255, 255, 0.5);
+  z-index: 500;
+}
+
+.card3:hover p {
+  color: #00838d;
+}
+
+.card3:hover .go-corner {
+  transition: opactiy 0.3s linear;
+  opacity: 1;
+}
+
+.card4 {
+  display: block;
+  top: 0px;
+  position: relative;
+  max-width: 262px;
+  background-color: #fff;
+  border-radius: 4px;
+  padding: 32px 24px;
+  margin: 12px;
+  text-decoration: none;
+  overflow: hidden;
+  border: 1px solid #ccc;
+}
+
+.card4 .go-corner {
+  background-color: #00838d;
+  height: 100%;
+  width: 16px;
+  padding-right: 9px;
+  border-radius: 0;
+  transform: skew(6deg);
+  margin-right: -36px;
+  align-items: start;
+  background-image: linear-gradient(-45deg, #8f479a 1%, #dc2a74 100%);
+}
+
+.card4 .go-arrow {
+  transform: skew(-6deg);
+  margin-left: -2px;
+  margin-top: 9px;
+  opacity: 0;
+}
+
+.card4:hover {
+  border: 1px solid #cd3d73;
+}
+
+.card4 h3 {
+  margin-top: 8px;
+}
+
+.card4:hover .go-corner {
+  margin-right: -12px;
+}
+
+.card4:hover .go-arrow {
+  opacity: 1;
+}
+@keyframes trnslate{
+    0%{
+        transform: translateX(100px);
+    }
+    50%{
+        transform: translateX(200px);
+    }
+    100%{
+        transform: translateX(300px);
+    }
+}
+/* From Uiverse.io by Smit-Prajapati */ 
+.card-first {
+  width: 300px;
+  height: 200px;
+  background:inherit;
+  position: relative;
+  display: grid;
+  place-content: center;
+  border-radius: 10px;
+  overflow: hidden;
+  transition: all 0.5s ease-in-out;
+}
+
+#logo-main, #logo-second {
+  height: 100%;
+}
+
+#logo-main {
+  fill: #bd9f67;
+}
+
+#logo-second {
+  padding-bottom: 10px;
+  fill: none;
+  stroke: #bd9f67;
+  stroke-width: 1px;
+}
+
+.border-height {
+  position: absolute;
+  inset: 0px;
+  border: 2px solid #bd9f67;
+  opacity: 0;
+  transform: rotate(10deg);
+  transition: all 0.5s ease-in-out;
+}
+
+.bottom-text-first {
+  position: absolute;
+  left: 50%;
+  bottom: 13px;
+  transform: translateX(-50%);
+  font-size: 6px;
+  text-transform: uppercase;
+  padding: 0px 5px 0px 8px;
+  color: #bd9f67;
+  background: #243137;
+  opacity: 0;
+  letter-spacing: 7px;
+  transition: all 0.5s ease-in-out;
+}
+
+.content {
+  transition: all 0.5s ease-in-out;
+}
+
+.content .logo {
+  height: 35px;
+  position: relative;
+  width: 33px;
+  overflow: hidden;
+  transition: all 1s ease-in-out;
+}
+
+.content .logo .logo1 {
+  height: 33px;
+  position: absolute;
+  left: 0;
+}
+
+.content .logo .logo2 {
+  height: 33px;
+  position: absolute;
+  left: 33px;
+}
+
+.content .logo .trail {
+  position: absolute;
+  right: 0;
+  height: 100%;
+  width: 100%;
+  opacity: 0;
+}
+
+.content .logo-bottom-text {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  margin-top: 30px;
+  color: #bd9f67;
+  padding-left: 8px;
+  font-size: 11px;
+  opacity: 0;
+  letter-spacing: none;
+  transition: all 0.5s ease-in-out 0.5s;
+}
+
+.card-first:hover {
+  border-radius: 0;
+  transform: scale(1.1);
+  background:inherit;
+}
+
+.card-first:hover .logo {
+  width: 134px;
+  animation: opacity 1s ease-in-out;
+}
+
+.card-first:hover .border-height {
+  inset: 15px;
+  opacity: 1;
+  transform: rotate(0);
+}
+
+.card-first:hover .bottom-text-first {
+  letter-spacing: 3px;
+  opacity: 1;
+  transform: translateX(-50%);
+}
+
+.card-first:hover .content .logo-bottom-text {
+  opacity: 1;
+  letter-spacing: 9.5px;
+}
+
+.card-first:hover .trail {
+  animation: trail 1s ease-in-out;
+}
+
+@keyframes opacity {
+  0% {
+    border-right: 1px solid transparent;
+  }
+
+  10% {
+    border-right: 1px solid #bd9f67;
+  }
+
+  80% {
+    border-right: 1px solid #bd9f67;
+  }
+
+  100% {
+    border-right: 1px solid transparent;
+  }
+}
+
+@keyframes trail {
+  0% {
+    background: linear-gradient(90deg, rgba(189, 159, 103, 0) 90%, rgb(189, 159, 103) 100%);
+    opacity: 0;
+  }
+
+  30% {
+    background: linear-gradient(90deg, rgba(189, 159, 103, 0) 70%, rgb(189, 159, 103) 100%);
+    opacity: 1;
+  }
+
+  70% {
+    background: linear-gradient(90deg, rgba(189, 159, 103, 0) 70%, rgb(189, 159, 103) 100%);
+    opacity: 1;
+  }
+
+  95% {
+    background: linear-gradient(90deg, rgba(189, 159, 103, 0) 90%, rgb(189, 159, 103) 100%);
+    opacity: 0;
+  }
+}
+
+
+#p-style-card-finished-page{
+    color: rgb(255, 157, 0);
+    margin:5px;
+    padding: 5px;
+     font-family: "Lobster", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+
+}
+/* From Uiverse.io by deamelo */ 
+.main-12 {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5em;
+}
+
+.up-12 {
+  display: flex;
+  flex-direction: row;
+  gap: 0.5em;
+}
+
+.down-12 {
+  display: flex;
+  flex-direction: row;
+  gap: 0.5em;
+}
+
+.card1-12 {
+  width: 90px;
+  height: 90px;
+  outline: none;
+  border: none;
+  background: white;
+  border-radius: 90px 5px 5px 5px;
+  box-shadow: rgba(50, 50, 93, 0.25) 0px 2px 5px -1px,
+    rgba(0, 0, 0, 0.3) 0px 1px 3px -1px;
+  transition: 0.2s ease-in-out;
+}
+
+.whatsapp-12 {
+  margin-top: 1.5em;
+  margin-left: 1.2em;
+  fill: #00ff00;
+}
+
+.card2-12 {
+  width: 90px;
+  height: 90px;
+  outline: none;
+  border: none;
+  background: white;
+  border-radius: 5px 90px 5px 5px;
+  box-shadow: rgba(50, 50, 93, 0.25) 0px 2px 5px -1px,
+    rgba(0, 0, 0, 0.3) 0px 1px 3px -1px;
+  transition: 0.2s ease-in-out;
+}
+
+.linkedin-12 {
+  margin-top: 1.5em;
+  margin-left: -0.9em;
+  fill: #0077b5;
+}
+
+.card3-12 {
+  width: 90px;
+  height: 90px;
+  outline: none;
+  border: none;
+  background: white;
+  border-radius: 5px 5px 5px 90px;
+  box-shadow: rgba(50, 50, 93, 0.25) 0px 2px 5px -1px,
+    rgba(0, 0, 0, 0.3) 0px 1px 3px -1px;
+  transition: 0.2s ease-in-out;
+}
+
+.github-12 {
+  margin-top: -0.6em;
+  margin-left: 1.2em;
+}
+
+.card4-12 {
+  width: 90px;
+  height: 90px;
+  outline: none;
+  border: none;
+  background: white;
+  border-radius: 5px 5px 90px 5px;
+  box-shadow: rgba(50, 50, 93, 0.25) 0px 2px 5px -1px,
+    rgba(0, 0, 0, 0.3) 0px 1px 3px -1px;
+  transition: 0.2s ease-in-out;
+}
+
+.discord-12 {
+  margin-top: -0.9em;
+  margin-left: -1.2em;
+  fill: #8c9eff;
+}
+
+.card1-12:hover {
+  cursor: pointer;
+  scale: 1.1;
+  background-color: #00ff00;
+}
+
+.card1-12:hover .whatsapp-12 {
+  fill: white;
+}
+
+.card2-12:hover {
+  cursor: pointer;
+  scale: 1.1;
+  background-color: #0077b5;
+}
+
+.card2-12:hover .linkedin-12 {
+  fill: white;
+}
+
+.card3-12:hover {
+  cursor: pointer;
+  scale: 1.1;
+  background-color: black;
+}
+
+.card3-12:hover .github-12 {
+  fill: white;
+}
+
+.card4-12:hover {
+  cursor: pointer;
+  scale: 1.1;
+  background-color: #8c9eff;
+}
+
+.card4-12:hover .discord-12 {
+  fill: white;
+}
+
+/* From Uiverse.io by MijailVillegas */ 
+.card-column-link {
+  max-width: fit-content;
+  border-radius: 15px;
+  display: flex;
+  flex-direction: column;
+  align-content: center;
+  justify-content: center;
+  gap: 1rem;
+  backdrop-filter: blur(15px);
+  box-shadow: inset 0 0 20px rgba(255, 255, 255, 0.192),
+    inset 0 0 5px rgba(255, 255, 255, 0.274), 0 5px 5px rgba(0, 0, 0, 0.164);
+  transition: 0.5s;
+}
+
+.card-column-link:hover {
+  animation: ease-out 5s;
+  background: rgba(173, 173, 173, 0.05);
+}
+
+.card-column-link ul {
+  padding: 1rem;
+  display: flex;
+  list-style: none;
+  gap: 1rem;
+  align-items: center;
+  justify-content: center;
+  align-content: center;
+  flex-wrap: wrap;
+  flex-direction: column;
+}
+
+.card-column-link ul li {
+  cursor: pointer;
+}
+
+.svg {
+  transition: all 0.3s;
+  /* if you find some problems change w - h : 30px*/
+  padding: 1rem;
+  height: 60px;
+  width: 60px;
+  border-radius: 100%;
+  color: rgb(0, 157, 162);
+  fill: currentColor;
+  box-shadow: inset 0 0 20px rgba(255, 255, 255, 0.3),
+    inset 0 0 5px rgba(255, 255, 255, 0.5), 0 5px 5px rgba(0, 0, 0, 0.164);
+}
+
+.text-column-link {
+  opacity: 0;
+  border-radius: 5px;
+  font-weight: bold;
+  padding: 5px;
+  transition: all 0.3s;
+  color: rgb(0, 157, 162);
+  background-color: rgba(255, 255, 255, 0.3);
+  position: absolute;
+  z-index: 9999;
+  box-shadow: -5px 0 1px rgba(153, 153, 153, 0.2),
+    -10px 0 1px rgba(153, 153, 153, 0.2),
+    inset 0 0 20px rgba(255, 255, 255, 0.3),
+    inset 0 0 5px rgba(255, 255, 255, 0.5), 0 5px 5px rgba(0, 0, 0, 0.082);
+}
+
+/*isometric prooyection*/
+.iso-pro {
+  transition: 0.5s;
+}
+.iso-pro:hover a > .svg {
+  transform: translate(15px, -15px);
+  border-radius: 100%;
+}
+
+.iso-pro:hover .text {
+  opacity: 1;
+  transform: translate(25px, -2px) skew(-5deg);
+}
+
+.iso-pro:hover .svg {
+  transform: translate(5px, -5px);
+}
+
+.iso-pro span {
+  opacity: 0;
+  position: absolute;
+  color: #1877f2;
+  border-color: #1877f2;
+  box-shadow: inset 0 0 20px rgba(255, 255, 255, 0.3),
+    inset 0 0 5px rgba(255, 255, 255, 0.5), 0 5px 5px rgba(0, 0, 0, 0.164);
+  border-radius: 50%;
+  transition: all 0.3s;
+  height: 60px;
+  width: 60px;
+}
+
+.iso-pro:hover span {
+  opacity: 1;
+}
+
+.iso-pro:hover span:nth-child(1) {
+  opacity: 0.2;
+}
+
+.iso-pro:hover span:nth-child(2) {
+  opacity: 0.4;
+  transform: translate(5px, -5px);
+}
+
+.iso-pro:hover span:nth-child(3) {
+  opacity: 0.6;
+  transform: translate(10px, -10px);
+}
+.section-ten-first-div li::marker{
+  content:'';
+}
+
+
+
+/* From Uiverse.io by akshat-patel28 */ 
+.form-container {
+  width: 350px;
+  height: 500px;
+  background-color: #fff;
+  box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+  border-radius: 10px;
+  box-sizing: border-box;
+  padding: 20px 30px;
+}
+
+.title-ten-section {
+  text-align: center;
+  font-family: "Lucida Sans", "Lucida Sans Regular", "Lucida Grande",
+        "Lucida Sans Unicode", Geneva, Verdana, sans-serif;
+  margin: 10px 0 30px 0;
+  font-size: 28px;
+  font-weight: 800;
+}
+
+.form-ten-section {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  margin-bottom: 15px;
+}
+
+.input-ten-section {
+  border-radius: 20px;
+  border: 1px solid #c0c0c0;
+  outline: 0 !important;
+  box-sizing: border-box;
+  padding: 12px 15px;
+}
+
+.page-link {
+  text-decoration: underline;
+  margin: 0;
+  text-align: end;
+  color: #747474;
+  text-decoration-color: #747474;
+}
+
+.page-link-label {
+  cursor: pointer;
+  font-family: "Lucida Sans", "Lucida Sans Regular", "Lucida Grande",
+        "Lucida Sans Unicode", Geneva, Verdana, sans-serif;
+  font-size: 9px;
+  font-weight: 700;
+}
+
+.page-link-label:hover {
+  color: #000;
+}
+
+.form-btn {
+  padding: 10px 15px;
+  font-family: "Lucida Sans", "Lucida Sans Regular", "Lucida Grande",
+        "Lucida Sans Unicode", Geneva, Verdana, sans-serif;
+  border-radius: 20px;
+  border: 0 !important;
+  outline: 0 !important;
+  background: teal;
+  color: white;
+  cursor: pointer;
+  box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+}
+
+.form-btn:active {
+  box-shadow: none;
+}
+
+.sign-up-label {
+  margin: 0;
+  font-size: 10px;
+  color: #747474;
+  font-family: "Lucida Sans", "Lucida Sans Regular", "Lucida Grande",
+        "Lucida Sans Unicode", Geneva, Verdana, sans-serif;
+}
+
+.sign-up-link {
+  margin-left: 1px;
+  font-size: 11px;
+  text-decoration: underline;
+  text-decoration-color: teal;
+  color: teal;
+  cursor: pointer;
+  font-weight: 800;
+  font-family: "Lucida Sans", "Lucida Sans Regular", "Lucida Grande",
+        "Lucida Sans Unicode", Geneva, Verdana, sans-serif;
+}
+
+.buttons-container {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  margin-top: 20px;
+  gap: 15px;
+}
+
+.apple-login-button,
+    .google-login-button {
+  border-radius: 20px;
+  box-sizing: border-box;
+  padding: 10px 15px;
+  box-shadow: rgba(0, 0, 0, 0.16) 0px 10px 36px 0px,
+        rgba(0, 0, 0, 0.06) 0px 0px 0px 1px;
+  cursor: pointer;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: "Lucida Sans", "Lucida Sans Regular", "Lucida Grande",
+        "Lucida Sans Unicode", Geneva, Verdana, sans-serif;
+  font-size: 11px;
+  gap: 5px;
+}
+
+.apple-login-button {
+  background-color: #000;
+  color: #fff;
+  border: 2px solid #000;
+}
+
+.google-login-button {
+  border: 2px solid #747474;
+}
+
+.apple-icon,
+    .google-icon {
+  font-size: 18px;
+  margin-bottom: 1px;
+}
+
+#section-ten-first-div-li-one-text{
+  padding-right: 20px;
+}
